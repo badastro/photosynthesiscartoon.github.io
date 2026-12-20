@@ -1,0 +1,1524 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<FinalDraft DocumentType="Script" Template="No" Version="6">
+
+  <DocumentRef DateTime="20251226T200114" id="5cf207be-2fb8-4091-8ee3-b83bbdb3a89f">
+    <XRef DateTime="20250719T224917" id="326d3bbb-277d-4966-b8b4-fc0c38660087"/>
+    <XRef DateTime="20250719T225100" id="311bf653-30ed-4d65-a49b-1d9bc7012bab"/>
+    <XRef DateTime="20251226T183821" id="bb93caa9-e934-4cda-aa07-9ccab99bcbbd"/>
+  </DocumentRef>
+
+  <Content>
+    <Paragraph Type="Scene Heading" id="67c8084b-dbe1-4043-9f21-275709f2a5ec">
+      <SceneProperties Length="3/8" Page="1" Title="">
+        <SceneArcBeats/>
+      </SceneProperties>
+      <Text>Ext. Dirty City - Dawn</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="7da9e7af-4fe3-43b2-b7c6-11301c202139">
+      <Text>The gateway sign of </Text>
+      <Text Style="AllCaps">Dirty City, Woodwork</Text>
+      <Text> looms over the horizon. It reads: “The Cleanest City in the Garden Nation.”</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="7da9e7af-4fe3-43b2-b7c6-11301c202139">
+      <Text>Beyond the sign, </Text>
+      <Text Style="AllCaps">terracotta skyscrapers</Text>
+      <Text> and </Text>
+      <Text Style="AllCaps">ceramic pothouses</Text>
+      <Text> crowd the streets. These are where residents root themselves.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="22f790a3-2fcf-4c43-9c23-e20398b025f1">
+      <Text>A </Text>
+      <Text Style="AllCaps">plant citizen</Text>
+      <Text> walks a </Text>
+      <Text Style="AllCaps">pet beetle</Text>
+      <Text>. The Beetle lifts a leg and pees on the "Cleanest" sign. They notice an incoming </Text>
+      <Text Style="AllCaps">beetle bug</Text>
+      <Text Size="10"> </Text>
+      <Text Style="AllCaps">car</Text>
+      <Text> and dodge it before it crashes into the sign.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c072f865-8108-4723-a84e-8708facca52d">
+      <Text Style="AllCaps">Broccoli Police Squad cars</Text>
+      <Text> stop by the smoking Beetle Car. </Text>
+      <Text Style="AllCaps">Broccoli</Text>
+      <Text> </Text>
+      <Text Style="AllCaps">police</Text>
+      <Text> </Text>
+      <Text Style="AllCaps">Officers</Text>
+      <Text> exit their vehicles.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="b18448e7-4cf9-4c1b-98f6-e21e02257bd1">
+      <SceneProperties Length="5/8" Page="1" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="BROCCOLI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="PARSLEY">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="PYRUS">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Int. Beetle Car - ContinUOUS</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="c7e157e9-7fdb-49f5-b4d8-9c1c542d459d">
+      <Text>In the front seat, </Text>
+      <Text Style="AllCaps">Pyrus Crabapple</Text>
+      <Text> (13), a careless pear with limbs in a tan hoodie dress, is at the wheel. Beside them is a tearful boy named </Text>
+      <Text Style="AllCaps">Parsley Ram</Text>
+      <Text> (11), a sprout in brown overalls with bushy green hair and human-like limbs. Pyrus pulls out a Polaroid camera and snaps a selfie with Parsley.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="60377d72-f08d-4c6e-a7eb-66638dac48cf">
+      <Text>PyrUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="1ccb8a80-96f0-4b28-aaf3-6a0253f47632">
+      <Text Style="Italic">Photosynthesis</Text>
+      <Text>! Say it, Parsley!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="80bc9acb-e4b8-4c9d-a7d3-ac617d375d2b">
+      <Text>ParslEY</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical" id="779cfae4-6cd9-4f73-ba16-fb9729669d74">
+      <Text>(Crying)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="0ccac48b-5142-4b2a-a6fd-12a12fe8504b">
+      <Text>Photosynthesis...</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1422674a-1152-44c1-81c3-a28d70ce8bbd">
+      <Text>Pyrus</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="8089b0c6-fd17-4606-8ed7-1256a6645b57">
+      <Text>Your first police chase...</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="a2e53123-380c-47c7-9e4c-2e61a0810e15">
+      <Text>Broccoli (O.s.)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="4730a903-04d5-4cd7-a583-f07e5fe29316">
+      <Text>Come out with your leaves up!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="fbf5e343-8d1f-4d78-864a-f2de7e5f253c">
+      <Text>PyrUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="0d53eec1-8de7-4bf6-b946-fdf9133f2934">
+      <Text>The Broccolis!</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="fe7c0bc3-2fd2-400e-bd91-d6821bbc5d7d">
+      <Text>The sound of a single buzzing bee.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="cc652f78-82db-4316-be16-0e49f39b89ac">
+      <Text>Parsley</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="bde261ee-fc60-436b-af7b-a04dabba45e8">
+      <Text>I’m too young to go to jail!</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="9568f54c-5203-4780-bafb-a4c5abb0a994">
+      <Text>The car door opens. </Text>
+      <Text Style="AllCaps">Rau Ram</Text>
+      <Text> (30s), a motherly cilantro with red hands and gleaming hair, drags her son Parsley out.</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="b6113547-05e4-41b8-837e-9013404deff6">
+      <SceneProperties Length="1 6/8" Page="1" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="BROCCOLI">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="PARSLEY">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="POLICE">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="PYRUS">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+          <CharacterArcBeat Name="RAU">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Ext. Dirty City - Continuous</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="d917cb2a-ae94-4bdf-b972-c6790eea4a3c">
+      <Text>Rau</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="8d7713ee-bbb9-4a43-8895-54baa007dbd5">
+      <Text>Jail is too nice for you, Parsley!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="819e1c43-2d36-4870-a23f-017ad8e4a12d">
+      <Text>ParSLEY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="36b89236-34c3-46d8-9186-e73769cb4412">
+      <Text>Mom!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="b6c6b061-e025-4788-bcb4-fccee7757453">
+      <Text>PyrUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="58d05b9d-05a5-46c4-ab4e-80585b6c1621">
+      <Text Style="Italic">Chao</Text>
+      <Text>, Ms. Ram... Lovely day to </Text>
+      <Text AdornmentStyle="-1">driv</Text>
+      <Text>-</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="b39c76d6-d5e8-4ac4-a900-c769f71e52f8">
+      <Text>Rau</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="29e2fb0f-76f0-44d6-b53d-f6ca26440650">
+      <Text>Steal my Beetle again, huh Pyrus?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="44ac0b4a-302c-44ce-923b-23223169958c">
+      <Text>Broccoli</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="5ed0c4a1-ce6a-4615-8eaa-5c93b9fe0bf9">
+      <Text>These your kids, madam cilantro?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="399d482b-5d91-44e7-89ff-578a98c4577d">
+      <Text>RaU</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="13667626-c02d-428d-a253-1850e933760a">
+      <Text Style="Italic">Officer Broccoli</Text>
+      <Text>! Parsley is my picture-perfect little herb. Pyrus?</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="c47748a6-b830-4c4e-be87-002b74a1c168">
+      <Text>PyrUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="f7d73793-d6e0-44f5-8f26-d1fd12a84f97">
+      <Text>A pear and the cool kid on the block-</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="f521240c-efb5-43f1-80c1-c27a8a10e360">
+      <Text>ParSLEY</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="63adcd98-dffc-4398-a623-abc6b64a0973">
+      <Text>And my </Text>
+      <Text AdornmentStyle="-1">bestest</Text>
+      <Text> pal in the garden!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="554c4fb1-0eac-4a59-922b-d72419e1e856">
+      <Text>Rau</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="f3f79a08-caed-4467-a55b-8006f75390d4">
+      <Text>Son, your </Text>
+      <Text AdornmentStyle="-1">bestest</Text>
+      <Text> friend is mama.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="5a2e5903-00b8-4402-b562-7c9f5711d128">
+      <Text>Broccoli</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="2fc850a6-226a-4d8b-af7d-caeb886e4229">
+      <Text>Cilantro. Your family and your... pear? You are bad friends to our community in Dirty City, Woodwork.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="8d1c208a-9594-486b-ab9b-2c63ae490a41">
+      <Text>Rau nods to Parsley.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="28d8b1ef-a981-4363-9fa3-2b9d437dd7a3">
+      <Text>Parsley</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="e5c2675f-7a97-4c1f-9ca9-ee5593d057a3">
+      <Text>Sorry, Officer Broccoli. It won’t happen again.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="0b81586d-6283-4f4e-9719-ae297297af00">
+      <Text>PyRUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="ff2bc0a2-39c3-4765-a9ab-96e1981845d6">
+      <Text Style="Italic">It can’t happen again</Text>
+      <Text>. We crashed the Beetle car. It can’t drive-</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="5809ce5e-5cc5-40f3-a04f-9e0d411124b9">
+      <Text>Parsley shuts Pyrus’s lips.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="1e972e53-fc98-4a5e-96bd-b1e1f6282441">
+      <Text>Parsley</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="4caeda44-8672-4e18-a75f-c73dd8e7a6a6">
+      <Text AdornmentStyle="-1">Shhhhhhhhh</Text>
+      <Text>.......</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="1c9750de-f122-4e90-a2da-e59181c89ec4">
+      <Text>The sound of a bee drowns out Parsley’s shush.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="7c0bcba5-773e-42e6-b717-995706f152ac">
+      <Text>Broccoli</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="47c5951e-1739-43dd-afe4-641cf265203e">
+      <Text>We’ve heard enough. Put on the leaf-cuffs.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="f42fce72-f68d-45f2-b209-c8a3ab797941">
+      <Text>Rau</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="2c993943-63a5-4ef2-89c2-f1a8d7d140fb">
+      <Text>(Whistling) </Text>
+      <Text Style="Italic">Shelby Bombus</Text>
+      <Text>!</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="b768b767-7100-4f71-91c9-f2275cdbf2e8">
+      <Text Style="AllCaps">Shelby Bombus</Text>
+      <Text>, a cat-sized Bee, lands on Rau’s shoulder.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="246a1488-ec9e-45e0-8846-bbb80dbf8046">
+      <Text>Police</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="ffb812ae-53ba-4bb8-81ed-4092734fa693">
+      <Text>Aww...</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="b0570e1a-d7cf-4962-8ab7-c9ac62f43870">
+      <Text>Shelby shows off her stinger.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="c3a6e4cd-b3e8-4eb6-9f31-fa9b76f72868">
+      <Text>Police</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="5d7e86df-c56a-46b4-a513-5c2b1688f972">
+      <Text>Ahh!!!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="20eabb56-f888-4b20-95be-c3a7566d9973">
+      <Text>BrocCOLI</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="157310aa-ea8d-43ce-b2d2-a50f05f2db7b">
+      <Text>We’ve got a Code B! Code B!</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="71d5040c-e292-4c82-a9fb-817f85a69eae">
+      <Text>The Broccolis run into their squad cars and drive away.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="2716d3ea-3d93-4e80-9367-c4cdfe96a761">
+      <Text>Rau, Parsley, and Pyrus walk deeper into Dirty City. Shelby buzzes and lands on Pyrus’s head.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ad1878f6-8f55-44a9-9d56-95ae0f587cec">
+      <Text>PyrUS</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="c564c92a-04bd-4e55-9bf9-0731aef523ae">
+      <Text>I buzz you, Bombus!</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="a89b2fe2-16cf-4bdb-897d-bd2a56c9e5e9">
+      <Text>Parsley</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="b6559d0d-9b1f-4646-8c28-ddfdabb9e8b5">
+      <Text>I’m so sorry, mama.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="ea5e125e-9a3e-4fff-a185-877c87811440">
+      <Text>Rau</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue" id="50012be7-3f52-4e25-93a1-f4b11dfaea8e">
+      <Text>Don’t be sorry. Be better, Parsley. If you two keep going on these wild adventures, I could lose my salon license and </Text>
+      <Text AdornmentStyle="-1">Salontro</Text>
+      <Text> would go out of business...</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading" id="36919664-ff2d-4534-8e24-ab789e250416">
+      <SceneProperties Length="4/8" Page="3" Title="">
+        <SceneArcBeats>
+          <CharacterArcBeat Name="COMPANY">
+            <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+          </CharacterArcBeat>
+        </SceneArcBeats>
+      </SceneProperties>
+      <Text>Ext. </Text>
+      <Text AdornmentStyle="-1">Salontro</Text>
+      <Text> - conTINUOUS</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="91441649-b765-429e-bd76-63ab42eaec99">
+      <Text>They walk towards a beautiful, whimsical, plant-based salon where </Text>
+      <Text Style="AllCaps">patrons</Text>
+      <Text> await the arrival of Rau, the businessowner.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="8bd3e16e-8d7f-4017-bba6-0b599aefa396">
+      <Text>Rau pulls out her Polaroid camera and prepares a selfie.</Text>
+    </Paragraph>
+    <Paragraph Type="Character" id="262cd8f7-2762-40e8-b9ac-f9a15e01849c">
+      <Text>Company</Text>
+    </Paragraph>
+    <Paragraph Type="General" id="39c8bfae-c38e-4754-99ba-db951e37a2d4">
+      <Text>          Photosynthesis! Photosynthesis! Photo!</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="4c245d3d-d169-4063-9ecd-433c8fa1eedc">
+      <Text Style="AllCaps">Flash</Text>
+      <Text>.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="e7d4a034-ce3c-4897-b63b-991f7dd19c3b">
+      <Text Style="AllCaps">Begin Main Titles</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="1a28fe51-38f0-4a48-b283-3a03a5ed2811">
+      <Text>The theme song plays over a montage of the series highlights. The sequence ends with a camera </Text>
+      <Text Style="AllCaps">flash</Text>
+      <Text>!</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="4a8eea2d-ec8c-4129-966d-dc23d064147f">
+      <Text>A Polaroid camera ejects a photo of the main characters and community. The </Text>
+      <Text Style="AllCaps">Photosynthesis </Text>
+      <Text>graphic appears embossed on the camera body. On the photo’s white border, the text reads: Created by David Quang Pham (&amp; Animated by Alicia </Text>
+      <Text AdornmentStyle="-1">Arwgar</Text>
+      <Text>!!!).</Text>
+    </Paragraph>
+    <Paragraph Type="End of Act" id="c0a95428-52eb-42b1-bfa7-8876bbd34885">
+      <Text Style="Underline+AllCaps">The End</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="22ecb2b9-0410-47ce-b810-c3ed1830a339">
+      <Text Style="AllCaps">Visual cue</Text>
+      <Text>: The end credits feature a montage of all photos taken throughout the episode, interspersed with behind-the-scenes production stills and concept art. The images are a scrapbook of the adventures and spirit of </Text>
+      <Text Style="Italic">Photosynthesis</Text>
+      <Text>.</Text>
+    </Paragraph>
+    <Paragraph Type="Action" id="06ba1d07-90c4-447b-a041-ecbf8cb057d5">
+      <Text>On the bottom of the photo is a hand-written green text: “How to Escape the Broccolis”</Text>
+    </Paragraph>
+  </Content>
+
+  <Watermarking Opacity="70" Position="Diagonal Descending">
+    <DynamicContent>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+    </DynamicContent>
+    <Distribution>
+      <Name></Name>
+    </Distribution>
+    <WatermarkImage Height="144"></WatermarkImage>
+  </Watermarking>
+
+  <HeaderAndFooter FooterFirstPage="Yes" FooterVisible="No" HeaderFirstPage="Yes" HeaderVisible="Yes" StartingPage="1">
+    <Header>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.00" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps">photosynthesis</Text>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">    "How to Escape the Broccolis"  </Text>
+        <DynamicLabel AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Active Revision"/>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">	</Text>
+        <DynamicLabel AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Page #"/>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">.</Text>
+        <Tabstops>
+          <Tabstop Position="4.50" Type="Center"/>
+          <Tabstop Position="7.25" Type="Right"/>
+        </Tabstops>
+      </Paragraph>
+    </Header>
+    <Footer>
+      <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""> </Text>
+      </Paragraph>
+    </Footer>
+  </HeaderAndFooter>
+
+  <SpellCheckIgnoreLists>
+    <IgnoredRanges/>
+    <IgnoredWords/>
+  </SpellCheckIgnoreLists>
+
+  <PageLayout BackgroundColor="#FFFFFFFFFFFF" BottomMargin="72" BreakDialogueAndActionAtSentences="Yes" DocumentLeading="Normal" FooterMargin="36" ForegroundColor="#000000000000" HeaderMargin="36" InvisiblesColor="#808080808080" TopMargin="72" UsesSmartQuotes="Yes">
+    <PageSize Height="11.00" Width="8.50"/>
+    <AutoCastList AddParentheses="Yes" AutomaticallyGenerate="Yes" CastListElement="Cast List"/>
+  </PageLayout>
+
+  <WindowState Height="527" Left="4" Mode="Maximized" Top="2" Width="749"/>
+
+  <TextState Scaling="110" Selection="2381,2381" ShowInvisibles="No"/>
+
+  <ElementSettings Type="General">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="General"/>
+    <Behavior PaginateAs="General" ReturnKey="General" Shortcut="0" WinShortcut="0"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Scene Heading">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No" Type="Scene Heading"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Action" Shortcut="1" WinShortcut="1"/>
+    <Outline CanHide="No" Level="2"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Action">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Action"/>
+    <Behavior PaginateAs="Action" ReturnKey="Action" Shortcut="2" WinShortcut="2"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Character">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="3.50" RightIndent="7.25" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Character"/>
+    <Behavior PaginateAs="Character" ReturnKey="Dialogue" Shortcut="3" WinShortcut="3"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Parenthetical">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="-0.10" Leading="Regular" LeftIndent="3.00" RightIndent="5.50" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="Parenthetical"/>
+    <Behavior PaginateAs="Parenthetical" ReturnKey="Dialogue" Shortcut="4" WinShortcut="4"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Dialogue">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="2.50" RightIndent="6.00" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="Dialogue"/>
+    <Behavior PaginateAs="Dialogue" ReturnKey="Action" Shortcut="5" WinShortcut="5"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Transition">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="5.50" RightIndent="7.10" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Transition"/>
+    <Behavior PaginateAs="Transition" ReturnKey="Scene Heading" Shortcut="6" WinShortcut="6"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Shot">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Shot"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Action" Shortcut="7" WinShortcut="7"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Cast List">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.50" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No" Type="Cast List"/>
+    <Behavior PaginateAs="Action" ReturnKey="Action" Shortcut="8" WinShortcut="8"/>
+    <Outline CanHide="No" Level="1"/>
+  </ElementSettings>
+
+  <ElementSettings Type="New Act">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="Yes" Type="New Act"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Scene Heading" Shortcut="9" WinShortcut="9"/>
+    <Outline CanHide="No" Level="6"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Sequence">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No" Type="Sequence"/>
+    <Behavior PaginateAs="Scene Heading" ReturnKey="Scene Heading" Shortcut="Ctrl+8" WinShortcut="Shift+8"/>
+    <Outline CanHide="No" Level="4"/>
+  </ElementSettings>
+
+  <ElementSettings Type="End of Act">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Bold+Underline+AllCaps"/>
+    <ParagraphSpec Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" RightIndent="7.50" SpaceBefore="24" Spacing="1" StartsNewPage="No" Type="End of Act"/>
+    <Behavior PaginateAs="Character" ReturnKey="New Act" Shortcut="Ctrl+9" WinShortcut="Shift+9"/>
+    <Outline CanHide="No" Level="6"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Summary">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="12" Style="HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.88" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Summary"/>
+    <Behavior PaginateAs="Outline Body" ReturnKey="Summary" Shortcut="Ctrl+0" WinShortcut="Shift+0"/>
+    <Outline CanHide="Yes" Level="0"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 1">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="16" Style="Bold+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.88" RightIndent="7.50" SpaceBefore="16" Spacing="1" StartsNewPage="No" Type="Outline 1"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+1" WinShortcut="Shift+1"/>
+    <Outline CanHide="Yes" Level="7"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 2">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="14" Style="Bold+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.13" RightIndent="7.50" SpaceBefore="14" Spacing="1" StartsNewPage="No" Type="Outline 2"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+2" WinShortcut="Shift+2"/>
+    <Outline CanHide="Yes" Level="5"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Outline 3">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="12" Style="Bold+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.38" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Outline 3"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+3" WinShortcut="Shift+3"/>
+    <Outline CanHide="Yes" Level="3"/>
+  </ElementSettings>
+
+  <ElementSettings Type="Note">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#87878F8FE0E0" Font="Arial" RevisionID="0" Size="12" Style="Italic+HiddenText"/>
+    <ParagraphSpec Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.63" RightIndent="7.50" SpaceBefore="12" Spacing="1" StartsNewPage="No" Type="Note"/>
+    <Behavior PaginateAs="Outline" ReturnKey="Summary" Shortcut="Ctrl+4" WinShortcut="Shift+4"/>
+    <Outline CanHide="Yes" Level="1"/>
+  </ElementSettings>
+
+  <TitlePage>
+    <HeaderAndFooter FooterFirstPage="Yes" FooterVisible="No" HeaderFirstPage="No" HeaderVisible="Yes" StartingPage="1">
+      <Header>
+        <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <DynamicLabel AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="" Type="Page #"/>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">.</Text>
+        </Paragraph>
+      </Header>
+      <Footer>
+        <Paragraph Alignment="Right" FirstIndent="0.00" Leading="Regular" LeftIndent="1.25" OutlineLevel="1" RightIndent="-1.25" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      </Footer>
+    </HeaderAndFooter>
+    <Content>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Underline+AllCaps">Photosynthesis</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">Pilot: "Picture Perfect"</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">by</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">David Quang Pham</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">Revised Draft</Text>
+      </Paragraph>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">1/23/2026</Text>
+      </Paragraph>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">512 W 158th St #2 New York, New York 10032</Text>
+      </Paragraph>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">david</Text>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="4" Style=""> </Text>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">@</Text>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="4" Style=""> </Text>
+        <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">flavorpictures</Text>
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">.</Text>
+        <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">com</Text>
+      </Paragraph>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">616 818 5413</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Underline">Series</Text>
+      </Paragraph>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="">Follow the musical adventures of a tranplant salon owner, her son Parsley, his pear neighbor, and their picture perfect friends in the garden community of Dirty City, Woodwork.</Text>
+      </Paragraph>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      <Paragraph Alignment="Center" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+        <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style="Underline">Episode</Text>
+      </Paragraph>
+      <Paragraph Alignment="Full" FirstIndent="0.00" Leading="Regular" LeftIndent="1.00" OutlineLevel="1" RightIndent="7.50" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+    </Content>
+    <TextState Scaling="100" Selection="263,263" ShowInvisibles="No"/>
+  </TitlePage>
+
+  <SmartType>
+    <Characters>
+      <Character>Aardvark</Character>
+      <Character>AarDVARKs</Character>
+      <Character>Acadia</Character>
+      <Character>AcADIA &amp; Cát</Character>
+      <Character>AcaDIA &amp; CÁT
+</Character>
+      <Character>Amami Rabbits</Character>
+      <Character>ATV</Character>
+      <Character>Bombus</Character>
+      <Character>Campers</Character>
+      <Character>CUC</Character>
+      <Character>Cát</Character>
+      <Character>Dino</Character>
+      <Character>Horseshoe Crabs</Character>
+      <Character>Host</Character>
+      <Character>Kooky</Character>
+      <Character>Kudzu Lubata</Character>
+      <Character>Oci</Character>
+      <Character>Oci, Parsley, Pyrus</Character>
+      <Character>Officer</Character>
+      <Character>Parsley</Character>
+      <Character>Parsley, Pyrus, Oci</Character>
+      <Character>Phone</Character>
+      <Character>Piper Bell</Character>
+      <Character>Producer</Character>
+      <Character>Pyrus</Character>
+      <Character>Rau</Character>
+      <Character>Researcher 1</Character>
+      <Character>Researcher 2</Character>
+      <Character>Zea Mays</Character>
+      <Character>Tom Solan</Character>
+      <Character>Bella Donna</Character>
+      <Character>Verbena</Character>
+      <Character>Rose</Character>
+      <Character>Tulip</Character>
+      <Character>PYRUS &amp; PARSLEY</Character>
+      <Character>THUJA</Character>
+      <Character>Lami</Character>
+      <Character>MALUS</Character>
+      <Character>Handler</Character>
+      <Character>Principal Sequoia</Character>
+      <Character>Police</Character>
+      <Character>Polices</Character>
+      <Character>Broccoli</Character>
+    </Characters>
+    <Extensions>
+      <Extension>(V.O.)</Extension>
+      <Extension>(O.S.)</Extension>
+      <Extension>(O.C.)</Extension>
+      <Extension>(SUBTITLE)</Extension>
+      <Extension>(TEXT)</Extension>
+      <Extension>(Phone)</Extension>
+      <Extension>(Pre-lap)</Extension>
+    </Extensions>
+    <SceneIntros Separator=". ">
+      <SceneIntro>INT</SceneIntro>
+      <SceneIntro>EXT</SceneIntro>
+      <SceneIntro>I/E</SceneIntro>
+    </SceneIntros>
+    <Locations>
+      <Location>LIVING ISLAND</Location>
+      <Location>HAIPHONG HOSPITAL</Location>
+      <Location>UNDERWATER</Location>
+      <Location>OCEAN</Location>
+      <Location>CÁT'S ROOM IN HAIPHONG HOSPITAL</Location>
+      <Location>FOSSIL ISLAND</Location>
+      <Location>SEA</Location>
+      <Location>TALK SHOW SET, STAGE</Location>
+      <Location>BANG-LEVIN BIOLOGICAL STATION</Location>
+      <Location>BANG-LEVIN BIOLOGICAL STATION LAB</Location>
+      <Location>CÚC PHUONG NATIONAL PARK, VIETNAM</Location>
+      <Location>BANG-LEVIN BIOLOGICAL STATION LIBRARY</Location>
+      <Location>CÚC PHUONG NATIONAL PARK DOCK</Location>
+      <Location>FOSSIL ISLAND BEACH</Location>
+      <Location>BANG-LEVIN BIOLOGICAL STATION STAIRCASE</Location>
+      <Location>BANG-LEVIN BIOLOGICAL STATION PARKING LOT</Location>
+      <Location>HIGHWAY</Location>
+      <Location>FOSSIL ISLAND CLIFF</Location>
+      <Location>PORT NEWARK</Location>
+      <Location>EAST COAST</Location>
+      <Location>FOSSIL ISLAND BAY / EXT. UNDERWATER</Location>
+      <Location>BANG-LEVIN BIOLOGICAL STATION LOBBY</Location>
+      <Location>FOSSIL ISLAND - BAY &amp; UNDERWATER</Location>
+      <Location>BANG-LEVIN BIOLOGICAL STATION - LAB</Location>
+      <Location>BANGOR RACEWAY</Location>
+      <Location>CONTAINER</Location>
+      <Location>CARGO SHIP - BRIDGE</Location>
+      <Location>CARGO SHIP</Location>
+      <Location>GREEN ROOM</Location>
+      <Location>FOSSIL ISLAND - UNDERWATER</Location>
+      <Location>CAR</Location>
+      <Location>DEARBORN CAR</Location>
+      <Location>FRESH GROUND CAMPGROUND</Location>
+      <Location>FRESH GROUND FIREFLY PIT</Location>
+      <Location>FRESH GROUND TRAIL</Location>
+      <Location>FRESH GROUND BARN</Location>
+      <Location>DIRTY CITY</Location>
+      <Location>BEETLE CAR</Location>
+      <Location>SALONTRO</Location>
+      <Location>SALONTRO / FIGLEAF</Location>
+      <Location>SALONTRO - PARSLEY'S BEDROOM</Location>
+      <Location>ROOTIMENTARY SCHOOL</Location>
+      <Location>ROOTIMENTARY SCHOOL - PHOTO ROOM</Location>
+    </Locations>
+    <TimesOfDay Separator=" - ">
+      <TimeOfDay>DAY</TimeOfDay>
+      <TimeOfDay>NIGHT</TimeOfDay>
+      <TimeOfDay>AFTERNOON</TimeOfDay>
+      <TimeOfDay>MORNING</TimeOfDay>
+      <TimeOfDay>EVENING</TimeOfDay>
+      <TimeOfDay>LATER</TimeOfDay>
+      <TimeOfDay>MOMENTS LATER</TimeOfDay>
+      <TimeOfDay>CONTINUOUS</TimeOfDay>
+      <TimeOfDay>THE NEXT DAY</TimeOfDay>
+      <TimeOfDay>MAGIC HOUR</TimeOfDay>
+      <TimeOfDay>DAWN</TimeOfDay>
+      <TimeOfDay>DUSK</TimeOfDay>
+      <TimeOfDay>SAME</TimeOfDay>
+      <TimeOfDay>SAME TIME</TimeOfDay>
+      <TimeOfDay>MINUTES LATER</TimeOfDay>
+      <TimeOfDay>HOURS LATER</TimeOfDay>
+      <TimeOfDay>PRESENT</TimeOfDay>
+      <TimeOfDay>PRINCIPAL'S OFFICE</TimeOfDay>
+      <TimeOfDay>EARLIER</TimeOfDay>
+    </TimesOfDay>
+    <Transitions>
+      <Transition>CUT TO:</Transition>
+      <Transition>FADE IN:</Transition>
+      <Transition>FADE OUT.</Transition>
+      <Transition>FADE TO:</Transition>
+      <Transition>DISSOLVE TO:</Transition>
+      <Transition>BACK TO:</Transition>
+      <Transition>MATCH CUT TO:</Transition>
+      <Transition>JUMP CUT TO:</Transition>
+      <Transition>FADE TO BLACK.</Transition>
+      <Transition>SMASH CUT TO:</Transition>
+      <Transition>CUT TO BLACK.</Transition>
+      <Transition>TIME CUT:</Transition>
+      <Transition>FADE OUT</Transition>
+    </Transitions>
+  </SmartType>
+
+  <MoresAndContinueds>
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+    <DialogueBreaks AutomaticCharacterContinueds="Yes" BottomOfPage="Yes" DialogueBottom="(MORE)" DialogueTop="(CONT'D)" TopOfNext="Yes"/>
+    <SceneBreaks ContinuedNumber="No" SceneBottom="(CONTINUED)" SceneBottomOfPage="No" SceneTop="CONTINUED:" SceneTopOfNext="No"/>
+  </MoresAndContinueds>
+
+  <LockedPages/>
+
+  <Revisions ActiveSet="1" Location="7.75" RevisionMode="No" RevisionsShown="Active" ShowPageColor="No">
+    <Revision FullRevision="No" ID="1" Mark="*" Name="11/20/26" PageColor="#C6C6EDEDFEFE" Style=""/>
+    <Revision FullRevision="No" ID="2" Mark="*" Name="Pink Rev. (mm/dd/yy)" PageColor="#FDFDCCCCD4D4" Style=""/>
+    <Revision FullRevision="No" ID="3" Mark="*" Name="Yellow Rev. (mm/dd/yy)" PageColor="#FDFDFFFFABAB" Style=""/>
+    <Revision FullRevision="No" ID="4" Mark="*" Name="Green Rev. (mm/dd/yy)" PageColor="#D1D1FEFED0D0" Style=""/>
+    <Revision FullRevision="No" ID="5" Mark="*" Name="Goldenrod Rev. (mm/dd/yy)" PageColor="#FAFACDCD3939" Style=""/>
+    <Revision FullRevision="No" ID="6" Mark="*" Name="Buff Rev. (mm/dd/yy)" PageColor="#FCFCEDED9D9D" Style=""/>
+    <Revision FullRevision="No" ID="7" Mark="*" Name="Salmon Rev. (mm/dd/yy)" PageColor="#F8F8AEAE8E8E" Style=""/>
+    <Revision FullRevision="No" ID="8" Mark="*" Name="Cherry Rev. (mm/dd/yy)" PageColor="#FBFBA4A4B4B4" Style=""/>
+    <Revision FullRevision="No" ID="9" Mark="*" Name="Tan Rev. (mm/dd/yy)" PageColor="#FDFDF1F1C7C7" Style=""/>
+    <Revision FullRevision="No" ID="10" Mark="*" Name="2nd White Rev. (mm/dd/yy)" PageColor="#FFFFFFFFFFFF" Style=""/>
+    <Revision FullRevision="No" ID="11" Mark="*" Name="2nd Blue Rev. (mm/dd/yy)" PageColor="#C6C6EDEDFEFE" Style=""/>
+    <Revision FullRevision="No" ID="12" Mark="*" Name="2nd Pink Rev. (mm/dd/yy)" PageColor="#FDFDCCCCD4D4" Style=""/>
+    <Revision FullRevision="No" ID="13" Mark="*" Name="2nd Yellow Rev. (mm/dd/yy)" PageColor="#FDFDFFFFABAB" Style=""/>
+    <Revision FullRevision="No" ID="14" Mark="*" Name="2nd Green Rev. (mm/dd/yy)" PageColor="#D1D1FEFED0D0" Style=""/>
+    <Revision FullRevision="No" ID="15" Mark="*" Name="2nd Goldenrod Rev. (mm/dd/yy)" PageColor="#FAFACDCD3939" Style=""/>
+    <Revision FullRevision="No" ID="16" Mark="*" Name="2nd Buff Rev. (mm/dd/yy)" PageColor="#FCFCEDED9D9D" Style=""/>
+    <Revision FullRevision="No" ID="17" Mark="*" Name="2nd Salmon Rev. (mm/dd/yy)" PageColor="#F8F8AEAE8E8E" Style=""/>
+    <Revision FullRevision="No" ID="18" Mark="*" Name="2nd Cherry Rev. (mm/dd/yy)" PageColor="#FBFBA4A4B4B4" Style=""/>
+    <Revision FullRevision="No" ID="19" Mark="*" Name="2nd Tan Rev. (mm/dd/yy)" PageColor="#FDFDF1F1C7C7" Style=""/>
+  </Revisions>
+
+  <SplitState ActivePanel="1" CardsAcross="2" ShowAction="Yes" ShowSceneTitle="Yes" ShowSummary="Yes" SplitMode="None" SplitterPosition="1358">
+    <ScriptPanel DisplayMode="Normal">
+      <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style=""/>
+    </ScriptPanel>
+  </SplitState>
+
+  <Macros>
+    <Macro Element="Scene Heading" Name="INT" Shortcut="Ctrl+Alt+1" Text="INT. " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="EXT" Shortcut="Ctrl+Alt+2" Text="EXT. " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="I/E" Shortcut="Ctrl+Alt+3" Text="I/E " Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="DAY" Shortcut="Ctrl+Alt+4" Text=" - DAY" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="NIGHT" Shortcut="Ctrl+Alt+5" Text=" - NIGHT" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="SUNRISE" Shortcut="Ctrl+Alt+6" Text=" - SUNRISE" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Scene Heading" Name="MAGIC" Shortcut="Ctrl+Alt+7" Text=" - MAGIC" Transition="Action">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Parenthetical" Name="CONT" Shortcut="Ctrl+Alt+8" Text="continuing" Transition="Dialogue">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Parenthetical" Name="INTER" Shortcut="Ctrl+Alt+9" Text="interrupting" Transition="Dialogue">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="None" Name="" Shortcut="Ctrl+Alt+0" Text="" Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="CUTTO" Shortcut="Ctrl+Shift+Alt+1" Text="CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Action" Name="FADEIN" Shortcut="Ctrl+Shift+Alt+2" Text="FADE IN:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FADEOUT" Shortcut="Ctrl+Shift+Alt+3" Text="FADE OUT." Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FADETO" Shortcut="Ctrl+Shift+Alt+4" Text="FADE TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="DISSLV" Shortcut="Ctrl+Shift+Alt+5" Text="DISSOLVE TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="BACKTO" Shortcut="Ctrl+Shift+Alt+6" Text="BACK TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="MATCHCUT" Shortcut="Ctrl+Shift+Alt+7" Text="MATCH CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="JUMPCUT" Shortcut="Ctrl+Shift+Alt+8" Text="JUMP CUT TO:" Transition="Scene Heading">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="Transition" Name="FBLACK" Shortcut="Ctrl+Shift+Alt+9" Text="FADE TO BLACK." Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+    <Macro Element="None" Name="" Shortcut="E" Text="" Transition="None">
+      <Alias Confirm="No" MatchCase="No" SmartReplace="Yes" Text="" WordOnly="No">
+        <ActivateIn Element="General"/>
+        <ActivateIn Element="Scene Heading"/>
+        <ActivateIn Element="Action"/>
+        <ActivateIn Element="Character"/>
+        <ActivateIn Element="Parenthetical"/>
+        <ActivateIn Element="Dialogue"/>
+        <ActivateIn Element="Transition"/>
+        <ActivateIn Element="Shot"/>
+      </Alias>
+    </Macro>
+  </Macros>
+
+  <Actors>
+    <Actor MacVoice="" Name="Man 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Man 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Woman 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Woman 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Boy 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Boy 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Girl 1" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Girl 2" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Old Man" Pitch="Normal" Speed="Medium" WinVoice=""/>
+    <Actor MacVoice="" Name="Old Woman" Pitch="Normal" Speed="Medium" WinVoice=""/>
+  </Actors>
+
+  <Cast>
+    <Narrator Actor="Man 1">
+      <Element Type="Character"/>
+      <Element Type="Dialogue"/>
+    </Narrator>
+    <Member Actor="" Character="Aardvark"/>
+    <Member Actor="" Character="AarDVARKs"/>
+    <Member Actor="" Character="Acadia"/>
+    <Member Actor="" Character="AcADIA &amp; Cát"/>
+    <Member Actor="" Character="AcaDIA &amp; CÁT&#xA;"/>
+    <Member Actor="" Character="Amami Rabbits"/>
+    <Member Actor="" Character="ATV"/>
+    <Member Actor="" Character="Bombus"/>
+    <Member Actor="" Character="Campers"/>
+    <Member Actor="" Character="CUC"/>
+    <Member Actor="" Character="Cát"/>
+    <Member Actor="" Character="Dino"/>
+    <Member Actor="" Character="Horseshoe Crabs"/>
+    <Member Actor="" Character="Host"/>
+    <Member Actor="" Character="Kooky"/>
+    <Member Actor="" Character="Kudzu Lubata"/>
+    <Member Actor="" Character="Oci"/>
+    <Member Actor="" Character="Oci, Parsley, Pyrus"/>
+    <Member Actor="" Character="Officer"/>
+    <Member Actor="" Character="Parsley"/>
+    <Member Actor="" Character="Parsley, Pyrus, Oci"/>
+    <Member Actor="" Character="Phone"/>
+    <Member Actor="" Character="Piper Bell"/>
+    <Member Actor="" Character="Producer"/>
+    <Member Actor="" Character="Pyrus"/>
+    <Member Actor="" Character="Rau"/>
+    <Member Actor="" Character="Researcher 1"/>
+    <Member Actor="" Character="Researcher 2"/>
+    <Member Actor="" Character="Zea Mays"/>
+    <Member Actor="" Character="Tom Solan"/>
+    <Member Actor="" Character="Bella Donna"/>
+    <Member Actor="" Character="Verbena"/>
+    <Member Actor="" Character="Rose"/>
+    <Member Actor="" Character="Tulip"/>
+    <Member Actor="" Character="PYRUS &amp; PARSLEY"/>
+    <Member Actor="" Character="THUJA"/>
+    <Member Actor="" Character="Lami"/>
+    <Member Actor="" Character="MALUS"/>
+    <Member Actor="" Character="Handler"/>
+    <Member Actor="" Character="Principal Sequoia"/>
+    <Member Actor="" Character="Police"/>
+    <Member Actor="" Character="Polices"/>
+    <Member Actor="" Character="Broccoli"/>
+  </Cast>
+
+  <SceneNumberOptions LeftLocation="0.75" NumberScheme="1A" RightLocation="7.38" ShowNumbersOnLeft="Yes" ShowNumbersOnRight="Yes">
+    <FontSpec AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Courier Final Draft" RevisionID="0" Size="12" Style=""/>
+  </SceneNumberOptions>
+
+  <CastList SortOption="Alphabetical">
+    <CustomOrder/>
+  </CastList>
+
+  <CharacterHighlighting>
+    <Character Color="#RRRRGGGGBBBB" Name="BROCCOLI" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="COMPANY" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="PARSLEY" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="POLICE" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="PYRUS" Visible="No"/>
+    <Character Color="#RRRRGGGGBBBB" Name="RAU" Visible="No"/>
+  </CharacterHighlighting>
+
+  <ScriptNavigatorPreferences>
+    <TableColumnSettings Filter="" IsSortAscending="Yes" Label="Script" SortColumn="Order" TableIdentifier="NavDynScenes" id="756b1668-c339-4fe9-a227-b968da86e94d"/>
+  </ScriptNavigatorPreferences>
+
+  <AltCollection/>
+
+  <TargetScriptLength>120</TargetScriptLength>
+
+  <ListItems>
+    <ListItem Color="#8F8FC3C36A6A" Id="1699bc7b-baf3-4a31-8f49-aa03834f3ebb" Title="PHOTOSYNTHESIS - PICTURE PERFECT BEAT BOARD" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="20" Style="Bold+Italic">Photosynthesis</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="20" Style=""> is a plant-based animated musical comedy set in a world inhabited by photogenic plants, where a cilantro and salon owner named Rau Ram tries to earn her green card in a garden that does not welcome her, her son Parsley, or other transplants.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8F8FC3C36A6A" Id="45abc32b-ffdd-4443-87e9-6d754e02ec19" Title="Act 1 (Photosyn-Thesis)" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">World before the story.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFA0A0A0A0" Id="b85333c6-13cb-4c84-a751-c6c26c5f4db9" Title="Cantaloupe Outlets - Crop Top" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFFFFFFFFF" Id="c4401872-acbe-449c-b362-cc4e10525bd8" Title="Opening Image" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="12" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">A lonely photo and immigration case file of Rau Ram, an expectant mother on her way to Dirty City, Woodwork.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8888CACAB8B8" Id="92398c54-40e7-4282-a11d-b14d103e388b" Title="Malus invites Rau to Retreat" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">To build trust in Pyrus, Malus invites Rau to their annual summer solstice retreat which she initially is hesitant of.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8F8FC3C36A6A" Id="78e6b69f-9617-4f81-b446-dd98c1f69d08" Title="Setup" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Rau Ram, a cilantro and expectant mother, emigrates to Dirty City. She could not find a home for her salon business. However, Malus, a nightclub owner and landlord, offers her their spare plot of land. The difference between them is night and day for the nightclub owner and salon owner. She soon has a son named Parsley.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8F8FC3C36A6A" Id="fa827937-9185-4d85-b26c-efc73337a2d8" Title="Theme Stated" Type="Beat">
+      <SubordinateTo Length="0.500" Level="Outline 2" Number="4.500" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">"A green card ain't green on the other side." - Malus Crabapple</Text>
+        </Paragraph>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No"/>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Rau believes a green card would grant her a place in the nation's soil. It can be as lonesome as not having one. Her photos are just her and her son now, but as they better the community, she will learn what it means to belong.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFFFFFFFFF" Id="04586afe-cb04-45f1-a9a2-4c387c4a2f39" Title="Catalyst" Type="Beat">
+      <SubordinateTo Length="0.500" Level="Outline 2" Number="12.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">After a dozen years, Rau’s green card application is finally up for review. It comes at a time when more “invasive species” are forced out of Woodwork. She’s only able to stay in this garden because her son is a natural born citizen. With a green card, she can legally own </Text>
+          <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Salontro</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style=""> and get it off Malus’s hand. It's April. She's need to get a green card before summer ends or she'll be uprooted when the Weed Out Act is ratified.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8F8FC3C36A6A" Id="759256fb-ef9c-437e-9b73-58c8b2b94419" Title="Debate" Type="Beat">
+      <SubordinateTo Length="12.000" Level="Outline 1" Number="12.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Pyrus, a pear suspended from their conservatory, visits town and stays with their </Text>
+          <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">unty</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style=""> Malus. They befriend the well-behave Parsley. Rau sees Pyrus as a bad influence.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFFFFFFFFF" Id="3504c90e-f8ff-4595-a789-5e53966e8c3f" Title="Break into Two " Type="Beat">
+      <SubordinateTo Length="0.500" Level="Outline 2" Number="24.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Rau could never save up when paying rent. However, Malus strikes a deal that they won’t charge them if Parsley is Pyrus’s school tutor.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#C0C0C0C0C0C0" Id="0ad7b75d-3e52-40dc-a1d3-3a5b375cabe0" Title="Break into Two (reminder)" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">Act Two, that is; it is where we leave the "Thesis" world behind and enter the upside-down "Anti-thesis" world of Act Two. The hero makes a choice — and his/her journey begins.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFFFFFFFFF" Id="153720ad-bff9-41f5-801e-22ccb28fb8db" Title="Act 2 (Anti-PS-thesis)" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Bizarro version of the world in Act 1.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFA0A0A0A0" Id="e23e687e-03e4-4955-8e0a-3910c22772bf" Title="Pyrus at Parsley's Ceremony" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">Pyrus makes a ruckus at the elementary school, where Parsley has a speech. Pyrus realizes Parsley is sheltered.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8F8FC3C36A6A" Id="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" Title="Fun and Games " Type="Beat">
+      <SubordinateTo Length="25.000" Level="Outline 1" Number="29.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Overtime, Rau saves enough to purchase </Text>
+          <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Salontro</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">. Parsley seems queer and weird to Rau. Malus asks Rau to come to their summer solstice retreat. Parsley opens up and asks to hang out with Pyrus as friends in Cantaloupe Outlets. Rau receives her green card in the mail. She cannot hold this news any longer and goes to see Parsley. She finds Parsley and Pyrus wearing crop tops which makes her lash out.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFFFFFFFFF" Id="a5458a05-045e-4d73-84b9-e6b843072919" Title="B Story " Type="Beat">
+      <SubordinateTo Length="0.500" Level="Outline 2" Number="29.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Rau needs all hands on deck to save up to purchase </Text>
+          <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Salontro</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">, while Parsley plays hooky with Pyrus and does everything they can to hide their adventures.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFFFFFFFFF" Id="e6069d36-6fdd-488a-a20a-3d50b18cf484" Title="Midpoint" Type="Beat">
+      <SubordinateTo Length="0.500" Level="Outline 2" Number="54.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Rau does this summer solstice retreat to get on Malus’s good side in buying Salontro. While on the retreat with Malus, she learns about Malus being kicked out by their parents for being queer and how they found a home in FigLeaf and their experience with immigrants. Malus gifts the deed to Salontro at no charge.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8F8FC3C36A6A" Id="dd503d43-7647-4297-9625-2d37fe5ceddf" Title="Bad Guys Close In" Type="Beat">
+      <SubordinateTo Length="20.000" Level="Outline 1" Number="54.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Parsley sneaks out. Pyrus has an unlawful rave at </Text>
+          <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">FigLeaf</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style=""> that leads to Parsley’s hospitalization and their arrest. Dirty City shuts down </Text>
+          <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">FigLeaf</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">.  Hoping to keep the family integrity, Rau decides not to stick up for Malus and blames their community for "misleading" her son.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFFFFFFFFF" Id="a4da8bec-cce8-4b27-b017-0f57cd816645" Title="All Is Lost" Type="Beat">
+      <SubordinateTo Length="0.500" Level="Outline 2" Number="74.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Rau keeps </Text>
+          <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Salontro</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style=""> salon, but her son Parsley won’t speak to her. She loses her regulars and lives on her savings.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8F8FC3C36A6A" Id="55783efd-8e75-4a55-93bd-97fe173ae34c" Title="Act 3 (Photo-Synthesis)" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">The worlds from Act 1 and Act 2 are merged in some way.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8F8FC3C36A6A" Id="95b2dfbb-9007-40d7-87d4-4df4521fbb05" Title="Dark Night of the Soul" Type="Beat">
+      <SubordinateTo Length="10.000" Level="Outline 1" Number="74.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">Parsley runs away with Pyrus to their hometown of Mt. Woodwork. No one will help even a Woodwork citizen find her son. Rau is alone (“A green card ain't green on the other side”).</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFA0A0A0A0" Id="4c1c8e33-f5e1-41db-ac0e-07a67e158f6f" Title="Pyrus is a lousy mentee" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">Parsley tries to tutor Pyrus.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFA0A0A0A0" Id="d613a37a-88d0-42e9-9eae-2e70a8365213" Title="The Herbivores Reality Show" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">Rau jokingly says it's easier to get on this Shark Tank-</Text>
+          <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">esque</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style=""> business reality show than a green card. She is right.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8888CACAB8B8" Id="78334d65-9270-4b97-85e0-c710690c56d8" Title="Business is Booming" Type="Beat">
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="0" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">Though Rau bombed her pitch to the investors cause Parsley showed up in a bad state due to Pyrus, </Text>
+          <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">Salontro</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style=""> thrives from public empathy which she sees as pity. It catches the attention of </Text>
+          <Text AdornmentStyle="-1" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">Rhizo</Text>
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="12" Style="">.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFFFFFFFFF" Id="a42faf22-d6e7-4043-acbf-2f0c55a88f57" Title="Break into Three" Type="Beat">
+      <SubordinateTo Length="0.500" Level="Outline 2" Number="84.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">On a calendar, Rau looks at past photos of her and Parsley. It’s been a photo of her alone these past many days. She finds the photobooth photo of Parsley and Pyrus. It’s the happiest Parsley has ever been.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#8F8FC3C36A6A" Id="0786cdd4-c949-4175-8dd4-3512bb049ab1" Title="Finale" Type="Beat">
+      <SubordinateTo Length="25.000" Level="Outline 1" Number="84.000" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">In a city auction, Rau almost wins FigLeaf’s domain, but Dandy Lyon Estate outbids. Rau squats on the premises, halting the demolition. She gains public support but is alone in a water-hunger strike. Secretary of Garden Security Rhizo and their Transplant Service Officers revoke Rau’s green card. Seeing the news, Parsley worries. He returns, making Rau leave her post. FigLeaf gets bulldozed. Rhizo chases Rau into Salontro, but Pyrus traps Rhizo in a tanning bed. Changed by its magic, Rhizo threatens the developers with legal action for exploitations of transplants. Rau knows she’ll have to wait another dozen years for her green card to be reconsidered. Malus builds Fig Palace. She uses her savings to create an internship for Pyrus.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem Color="#FFFFFFFFFFFF" Id="9e3c0e40-44d9-4b37-9b61-478b4c709b09" Title="Final Image" Type="Beat">
+      <SubordinateTo Length="0.500" Level="Outline 2" Number="108.500" Order="0" Type="PageGoal"/>
+      <Content>
+        <Paragraph Alignment="Left" FirstIndent="0.00" Leading="Regular" LeftIndent="0.00" OutlineLevel="1" RightIndent="1.39" SpaceBefore="0" Spacing="1" StartsNewPage="No">
+          <Text AdornmentStyle="0" Background="#FFFFFFFFFFFF" Color="#000000000000" Font="Arial" RevisionID="0" Size="15" Style="">A group photo of Rau surrounded by those who love her.</Text>
+        </Paragraph>
+      </Content>
+    </ListItem>
+    <ListItem EndCap="None" EndPoint="c4401872-acbe-449c-b362-cc4e10525bd8" FrontCap="Arrow" Id="fb40bb44-f67a-446a-8e2e-e9d16be25a98" StartPoint="78e6b69f-9617-4f81-b446-dd98c1f69d08" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="78e6b69f-9617-4f81-b446-dd98c1f69d08" FrontCap="Arrow" Id="2917b948-26d0-4c14-b28a-11645ded2226" StartPoint="04586afe-cb04-45f1-a9a2-4c387c4a2f39" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="fa827937-9185-4d85-b26c-efc73337a2d8" FrontCap="None" Id="fb8a8c5b-1d1e-43c9-aa5a-d246d6f8577a" StartPoint="78e6b69f-9617-4f81-b446-dd98c1f69d08" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="3504c90e-f8ff-4595-a789-5e53966e8c3f" FrontCap="Arrow" Id="63382392-b1c8-48f1-b2b5-feb3588ad8c4" StartPoint="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="04586afe-cb04-45f1-a9a2-4c387c4a2f39" FrontCap="Arrow" Id="63ea7bc7-17a3-446a-887f-b9441f795693" StartPoint="759256fb-ef9c-437e-9b73-58c8b2b94419" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="759256fb-ef9c-437e-9b73-58c8b2b94419" FrontCap="Arrow" Id="9ff06c24-01dd-41f8-922f-5cb25141aa6a" StartPoint="3504c90e-f8ff-4595-a789-5e53966e8c3f" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" FrontCap="Arrow" Id="ed99f224-1487-45a1-b0f8-043fb92f99cd" StartPoint="e6069d36-6fdd-488a-a20a-3d50b18cf484" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="0786cdd4-c949-4175-8dd4-3512bb049ab1" FrontCap="Arrow" Id="3423df24-ea1d-43e3-9d08-f36b889dcbf8" StartPoint="9e3c0e40-44d9-4b37-9b61-478b4c709b09" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="e6069d36-6fdd-488a-a20a-3d50b18cf484" FrontCap="Arrow" Id="1c32e1da-5d69-4440-8b1a-62db9f57ba1f" StartPoint="dd503d43-7647-4297-9625-2d37fe5ceddf" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="dd503d43-7647-4297-9625-2d37fe5ceddf" FrontCap="Arrow" Id="c7166b02-58eb-4fb9-8074-18183fc45a56" StartPoint="a4da8bec-cce8-4b27-b017-0f57cd816645" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="a4da8bec-cce8-4b27-b017-0f57cd816645" FrontCap="Arrow" Id="c2e3e5ea-6035-4d92-91c7-53110e620a08" StartPoint="95b2dfbb-9007-40d7-87d4-4df4521fbb05" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="95b2dfbb-9007-40d7-87d4-4df4521fbb05" FrontCap="Arrow" Id="28fc6b94-acf8-4762-ab41-79111d17c80c" StartPoint="a42faf22-d6e7-4043-acbf-2f0c55a88f57" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="a42faf22-d6e7-4043-acbf-2f0c55a88f57" FrontCap="Arrow" Id="58b0d236-41ed-4dd9-b4b8-5c5d3b839d1d" StartPoint="0786cdd4-c949-4175-8dd4-3512bb049ab1" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" FrontCap="None" Id="b7124754-09a1-48c9-acb2-8765577efaf7" StartPoint="4c1c8e33-f5e1-41db-ac0e-07a67e158f6f" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" FrontCap="None" Id="33e292e2-8ea3-4606-ad72-490a6588d1e7" StartPoint="e23e687e-03e4-4955-8e0a-3910c22772bf" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" FrontCap="None" Id="8db001e7-5f56-4991-b593-d631bd0419b0" StartPoint="92398c54-40e7-4282-a11d-b14d103e388b" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" FrontCap="None" Id="aa45d49b-9255-4f06-bc28-6666a267054a" StartPoint="d613a37a-88d0-42e9-9eae-2e70a8365213" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="78334d65-9270-4b97-85e0-c710690c56d8" FrontCap="None" Id="e8aecaf3-f558-4eec-8629-881668244ebb" StartPoint="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" Type="PeerLink"/>
+    <ListItem EndCap="None" EndPoint="b85333c6-13cb-4c84-a751-c6c26c5f4db9" FrontCap="None" Id="80513ae5-1492-4bd6-8f24-5659b5bb852f" StartPoint="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" Type="PeerLink"/>
+  </ListItems>
+
+  <DisplayBoards>
+    <DisplayBoard Height="10000" Id="ea5ac6af-4926-415c-897c-51bfeff25831" ScrollOrigin="0,0" Type="Beat" Width="24000" ZoomLevel="100.000">
+      <Item Height="120" Id="1699bc7b-baf3-4a31-8f49-aa03834f3ebb" Left="20" Top="20" Width="1000"/>
+      <Item Height="40" Id="b85333c6-13cb-4c84-a751-c6c26c5f4db9" Left="780" Top="1680" Width="240"/>
+      <Item Height="120" Id="78334d65-9270-4b97-85e0-c710690c56d8" Left="780" Top="1540" Width="240"/>
+      <Item Height="160" Id="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" Left="260" Top="900" Width="480"/>
+      <Item Height="240" Id="0786cdd4-c949-4175-8dd4-3512bb049ab1" Left="260" Top="1900" Width="480"/>
+      <Item Height="120" Id="9e3c0e40-44d9-4b37-9b61-478b4c709b09" Left="780" Top="1900" Width="240"/>
+      <Item Height="120" Id="a42faf22-d6e7-4043-acbf-2f0c55a88f57" Left="260" Top="1740" Width="440"/>
+      <Item Height="120" Id="95b2dfbb-9007-40d7-87d4-4df4521fbb05" Left="260" Top="1580" Width="480"/>
+      <Item Height="80" Id="a4da8bec-cce8-4b27-b017-0f57cd816645" Left="260" Top="1460" Width="440"/>
+      <Item Height="120" Id="dd503d43-7647-4297-9625-2d37fe5ceddf" Left="260" Top="1300" Width="480"/>
+      <Item Height="180" Id="e6069d36-6fdd-488a-a20a-3d50b18cf484" Left="260" Top="1100" Width="320"/>
+      <Item Height="120" Id="759256fb-ef9c-437e-9b73-58c8b2b94419" Left="260" Top="580" Width="480"/>
+      <Item Height="120" Id="3504c90e-f8ff-4595-a789-5e53966e8c3f" Left="260" Top="740" Width="440"/>
+      <Item Height="160" Id="04586afe-cb04-45f1-a9a2-4c387c4a2f39" Left="260" Top="380" Width="440"/>
+      <Item Height="160" Id="78e6b69f-9617-4f81-b446-dd98c1f69d08" Left="260" Top="180" Width="480"/>
+      <Item Height="240" Id="fa827937-9185-4d85-b26c-efc73337a2d8" Left="780" Top="340" Width="240"/>
+      <Item Height="120" Id="c4401872-acbe-449c-b362-cc4e10525bd8" Left="780" Top="180" Width="240"/>
+      <Item Height="400" Id="55783efd-8e75-4a55-93bd-97fe173ae34c" Left="20" Top="1740" Width="200"/>
+      <Item Height="100" Id="d613a37a-88d0-42e9-9eae-2e70a8365213" Left="780" Top="1420" Width="240"/>
+      <Item Height="100" Id="92398c54-40e7-4282-a11d-b14d103e388b" Left="780" Top="1300" Width="240"/>
+      <Item Height="100" Id="e23e687e-03e4-4955-8e0a-3910c22772bf" Left="780" Top="1180" Width="240"/>
+      <Item Height="60" Id="4c1c8e33-f5e1-41db-ac0e-07a67e158f6f" Left="780" Top="1100" Width="240"/>
+      <Item Height="160" Id="a5458a05-045e-4d73-84b9-e6b843072919" Left="780" Top="900" Width="240"/>
+      <Item Height="800" Id="153720ad-bff9-41f5-801e-22ccb28fb8db" Left="20" Top="900" Width="200"/>
+      <Item Height="120" Id="0ad7b75d-3e52-40dc-a1d3-3a5b375cabe0" Left="780" Top="740" Width="240"/>
+      <Item Height="680" Id="45abc32b-ffdd-4443-87e9-6d754e02ec19" Left="20" Top="180" Width="200"/>
+      <Item Height="22" Id="fb40bb44-f67a-446a-8e2e-e9d16be25a98" Left="730" Top="236" Width="60"/>
+      <Item Height="80" Id="fb8a8c5b-1d1e-43c9-aa5a-d246d6f8577a" Left="649" Top="330" Width="141"/>
+      <Item Height="60" Id="2917b948-26d0-4c14-b28a-11645ded2226" Left="478" Top="330" Width="24"/>
+      <Item Height="60" Id="63ea7bc7-17a3-446a-887f-b9441f795693" Left="478" Top="530" Width="26"/>
+      <Item Height="60" Id="63382392-b1c8-48f1-b2b5-feb3588ad8c4" Left="476" Top="850" Width="26"/>
+      <Item Height="60" Id="9ff06c24-01dd-41f8-922f-5cb25141aa6a" Left="477" Top="690" Width="26"/>
+      <Item Height="60" Id="ed99f224-1487-45a1-b0f8-043fb92f99cd" Left="444" Top="1050" Width="36"/>
+      <Item Height="40" Id="1c32e1da-5d69-4440-8b1a-62db9f57ba1f" Left="452" Top="1270" Width="30"/>
+      <Item Height="60" Id="c7166b02-58eb-4fb9-8074-18183fc45a56" Left="475" Top="1410" Width="27"/>
+      <Item Height="60" Id="c2e3e5ea-6035-4d92-91c7-53110e620a08" Left="475" Top="1530" Width="27"/>
+      <Item Height="60" Id="28fc6b94-acf8-4762-ab41-79111d17c80c" Left="477" Top="1690" Width="26"/>
+      <Item Height="60" Id="58b0d236-41ed-4dd9-b4b8-5c5d3b839d1d" Left="475" Top="1850" Width="25"/>
+      <Item Height="26" Id="3423df24-ea1d-43e3-9d08-f36b889dcbf8" Left="730" Top="1968" Width="60"/>
+      <Item Height="60" Id="b7124754-09a1-48c9-acb2-8765577efaf7" Left="703" Top="1050" Width="127"/>
+      <Item Height="140" Id="33e292e2-8ea3-4606-ad72-490a6588d1e7" Left="618" Top="1050" Width="212"/>
+      <Item Height="260" Id="8db001e7-5f56-4991-b593-d631bd0419b0" Left="576" Top="1050" Width="280"/>
+      <Item Height="380" Id="aa45d49b-9255-4f06-bc28-6666a267054a" Left="555" Top="1050" Width="315"/>
+      <Item Height="500" Id="e8aecaf3-f558-4eec-8629-881668244ebb" Left="541" Top="1050" Width="331"/>
+      <Item Height="640" Id="80513ae5-1492-4bd6-8f24-5659b5bb852f" Left="534" Top="1050" Width="365"/>
+    </DisplayBoard>
+    <DisplayBoard Height="90" Id="f54e428f-4469-484b-8c9d-7dba54866258" ScrollOrigin="926,0" Type="StoryMap" Width="14600" ZoomLevel="730.000">
+      <Lanes>
+        <Lane Id="c182cd4e-ef72-4f4c-b3ca-a866f235b80d" Label="Outline 1" Level="7" Type="Outline 1"/>
+        <Lane Id="9f25c9a1-6c03-4a2d-a974-0d73c8d529c8" Label="Outline 2" Level="5" Type="Outline 2"/>
+      </Lanes>
+      <Item Id="04586afe-cb04-45f1-a9a2-4c387c4a2f39" LaneId="9f25c9a1-6c03-4a2d-a974-0d73c8d529c8"/>
+      <Item Id="fa827937-9185-4d85-b26c-efc73337a2d8" LaneId="9f25c9a1-6c03-4a2d-a974-0d73c8d529c8"/>
+      <Item Id="759256fb-ef9c-437e-9b73-58c8b2b94419" LaneId="c182cd4e-ef72-4f4c-b3ca-a866f235b80d"/>
+      <Item Id="3504c90e-f8ff-4595-a789-5e53966e8c3f" LaneId="9f25c9a1-6c03-4a2d-a974-0d73c8d529c8"/>
+      <Item Id="60d099f4-3aa0-40fa-a3aa-6c80cdc0426d" LaneId="c182cd4e-ef72-4f4c-b3ca-a866f235b80d"/>
+      <Item Id="a5458a05-045e-4d73-84b9-e6b843072919" LaneId="9f25c9a1-6c03-4a2d-a974-0d73c8d529c8"/>
+      <Item Id="e6069d36-6fdd-488a-a20a-3d50b18cf484" LaneId="9f25c9a1-6c03-4a2d-a974-0d73c8d529c8"/>
+      <Item Id="dd503d43-7647-4297-9625-2d37fe5ceddf" LaneId="c182cd4e-ef72-4f4c-b3ca-a866f235b80d"/>
+      <Item Id="a4da8bec-cce8-4b27-b017-0f57cd816645" LaneId="9f25c9a1-6c03-4a2d-a974-0d73c8d529c8"/>
+      <Item Id="95b2dfbb-9007-40d7-87d4-4df4521fbb05" LaneId="c182cd4e-ef72-4f4c-b3ca-a866f235b80d"/>
+      <Item Id="a42faf22-d6e7-4043-acbf-2f0c55a88f57" LaneId="9f25c9a1-6c03-4a2d-a974-0d73c8d529c8"/>
+      <Item Id="0786cdd4-c949-4175-8dd4-3512bb049ab1" LaneId="c182cd4e-ef72-4f4c-b3ca-a866f235b80d"/>
+      <Item Id="9e3c0e40-44d9-4b37-9b61-478b4c709b09" LaneId="9f25c9a1-6c03-4a2d-a974-0d73c8d529c8"/>
+    </DisplayBoard>
+  </DisplayBoards>
+
+  <Writers/>
+
+  <WriterMarkup State="Off"/>
+
+  <TagData>
+    <TagCategories>
+      <TagCategory Color="#00003600B700" Id="01fc9642-84ff-4366-b37c-a3068dee57e8" Name="Cast Members" Number="2" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="028a4e2b-b507-4d09-88ab-90e3edae9071" Name="Background Actors" Number="3" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0377dbe6-77a3-41af-bda8-86eb2468fdbf" Name="Stunts" Number="4" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="04721a56-f54b-49c8-80ad-d53887d6b851" Name="Vehicles" Number="5" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="05c556eb-6bc1-4a3a-b09f-f8b5ba1b6afa" Name="Props" Number="6" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="069e18b8-2109-4f3d-94e7-d802027a60a8" Name="Special Effects" Number="8" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0726fa85-1e65-4ab8-87de-bf21d09b01f0" Name="Wardrobe" Number="9" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="08ae1eef-32ce-415f-9a9b-0982d2453ec4" Name="Makeup/Hair" Number="10" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="09cb0d1c-ce01-4f22-bb64-b5f2e6c491c6" Name="Animals" Number="11" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0ae40617-cc7c-48e6-ae2b-5aaecc09986f" Name="Animal Wrangler" Number="12" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0b0b44c9-aa4b-4c40-88b1-d94472ad7a26" Name="Music" Number="13" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0ce7d308-096d-4603-8fe8-349f72cd89ff" Name="Sound" Number="15" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0debb71b-5743-4c53-80cc-e17e841ce645" Name="Set Dressing" Number="17" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0e7a8fc5-5441-4bad-a9bf-5ddd3fe51c69" Name="Greenery" Number="18" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="0ff5cda4-4d43-4cfe-940f-91380c46fdad" Name="Special Equipment" Number="19" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="109d0eaa-0334-4823-ac0c-b44d3f209dc4" Name="Security" Number="20" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="1179a4b1-70ee-4011-b4a2-809a0af09e92" Name="Additional Labor" Number="21" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="12ab0932-e3b9-4b4a-bcd0-3da1b4e61d5e" Name="Visual Effects" Number="23" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="135cc9d1-c4d5-4d00-83d9-571f584ea9cd" Name="Mechanical Effects" Number="24" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="15b6f4fd-4e74-4ad8-9971-b239d88c2997" Name="Notes" Number="26" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="216f33fd-fc42-4269-be01-b05b18f815a0" Name="Comments" Number="31" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="47b02ff1-5161-4137-b736-f36eebba7643" Name="Camera" Number="7" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="63c140da-ef2b-491a-b416-b46f461abb89" Name="Script Day" Number="27" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="70877d87-30ef-45b6-be46-c6fa94b83a71" Name="Sequence" Number="29" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="849f1ebf-5507-4f33-bff6-3a5b4d73be14" Name="Unit" Number="28" Style="Bold"/>
+      <TagCategory Color="#000000000000" Id="8e5e75c2-713b-47df-a75f-f12648b98ded" Name="Synopsis" Number="1" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="c5e89e4d-f83e-4c28-950c-92a63f1b5f26" Name="Location" Number="30" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="c86eae40-3b01-41c3-a7de-6859e6ec971d" Name="Art Department" Number="16" Style="Bold"/>
+      <TagCategory Color="#94AA11150000" Id="ce04f547-f7ee-40c9-ab66-d95a0c98034e" Name="Miscellaneous" Number="25" Style="Bold"/>
+    </TagCategories>
+  </TagData>
+
+  <Characters>
+    <CharacterTraitData>
+      <Traits>
+        <Trait ID="a771e8a7-0c6f-401c-ab87-b50f83fc64b4" Name="Age" Type="text"/>
+        <Trait ID="6b3a0017-69de-4c7a-b6e8-1d0b4d2ad047" Name="Disability" Type="text"/>
+        <Trait ID="4b987a9f-24dc-44ae-9bb5-0756485c1c80" Name="Ethnicity" Type="text"/>
+        <Trait ID="611965b7-ffab-41a1-a154-023ea8caf768" Name="Gender" Type="text"/>
+        <Trait ID="9b51b304-a8c0-4277-a841-342b5f84fc65" Name="Occupation" Type="text"/>
+        <Trait ID="ecdbbc67-9a69-40dc-8e9f-745a665ab73a" Name="Orientation" Type="text"/>
+        <Trait ID="338d378b-5235-40ad-8102-0dbe0b32ff84" Name="Role" Type="text"/>
+      </Traits>
+      <Holders/>
+    </CharacterTraitData>
+    <ChartOptions Identifier="InclusivityAnalysis">
+      <FilterSets/>
+    </ChartOptions>
+  </Characters>
+
+  <ScriptNotes/>
+
+  <Navigator>
+    <Tabs>
+      <Tab Selected="Yes" id="756b1668-c339-4fe9-a227-b968da86e94d"/>
+    </Tabs>
+  </Navigator>
+
+  <Images/>
+
+  <Outlines Paragraphs="Show" StructureLines="Hide"/>
+
+</FinalDraft>
